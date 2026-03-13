@@ -21,5 +21,8 @@ Protecting your files to prevent code theft or cracking is crucial in certain si
 Note however that the protected file may take a little longer to open - this is barely noticeable in reality.
 (There is also a risk of false positives with the anti-DBG.)
 
+## Need help ?
+Contact me on discord `edstine.` or on telegram [@edstine](https://t.me/edstine) (Im not really active on TG)
+
 ## Disclaimer
 > UAC Protect was designed for educational purposes only. I am not responsible for the use of this software.
