@@ -5,20 +5,6 @@ import os
 import sys
 from pystyle import *
 
-# -------------------------------------------------
-
-required = {"pystyle", "nuitka"}
-installed = {pkg.key for pkg in pkg_resources.working_set}
-
-missing = required - installed
-
-if missing:
-    print()
-    print(Colorate.Horizontal(Colors.purple_to_blue, f"     [+] Installation des modules manquants : {missing}"))
-    subprocess.check_call([sys.executable, "-m", "pip", "install", *missing])
-
-# -------------------------------------------------
-
 def cls():
     linux = "clear"
     windows = "cls"
