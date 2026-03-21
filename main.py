@@ -1,5 +1,3 @@
-import pkg_resources
-import subprocess
 import time
 import os
 import sys
